@@ -1,26 +1,15 @@
 # Afzalbek Azimov — Portfolio
 
-## GitHub Pages orqali bepul joylashtirish
+SEO yangilanishi: 2026-11-28.
 
-1. GitHub hisobingizga kiring: https://github.com/
-2. Yangi repository yarating. Nomi aynan `Azmff17.github.io` bo‘lsin (Azmff17).
-3. Ushbu papkadagi `index.html`, `style.css` va `favicon.svg` fayllarini repository'ga yuklang.
-4. `index.html` ichidagi `Azmff17` yozuvini GitHub username'ingizga almashtiring.
-5. `YOUR-EMAIL@example.com` joylariga ommaga ko‘rsatmoqchi bo‘lgan emailingizni kiriting yoki email havolalarini olib tashlang.
-6. Repository → Settings → Pages bo‘limiga kiring. Build and deployment qismida `Deploy from a branch`, branch `main`, folder `/ (root)` tanlang va Save bosing.
-7. Bir oz kuting. Saytingiz `https://Azmff17.github.io/` manzilida ochiladi.
+## GitHub Pages
+Repository root papkasiga quyidagi fayllarni joylang: `index.html`, `style.css`, `robots.txt`, `sitemap.xml` va mavjud `favicon.svg`.
 
-## Muhim
-- Huquqiy/ma’muriy ishga oid ma’lumot ommaviy sahifaga qo‘shilmadi: bunday ma’lumot shaxsiy va professional portfolio uchun zarur emas.
-- Sertifikat, maktab shahodatnomasi raqami, QR-kod, uy manzili, telefon yoki boshqa maxfiy ma’lumotlarni ochiq joylamang.
-- Maktab raqamlari va o‘qish yillari foydalanuvchi bergan ma’lumotlar asosida kiritildi. Joylashdan oldin ularni tekshirib chiqing.
-- `canonical` manzilini haqiqiy GitHub Pages manzilingizga almashtiring.
-- Google indekslashi kafolatlanmaydi va vaqt olishi mumkin.
+Sayt: https://azmff17.github.io/
+Sitemap: https://azmff17.github.io/sitemap.xml
+Robots: https://azmff17.github.io/robots.txt
 
+`index.html` ichida `ProfilePage` va `Person` uchun JSON-LD structured data, canonical URL hamda Open Graph/Twitter preview metama’lumotlari mavjud. `sameAs` havolalari GitHub, Telegram va Instagram profillariga yo‘naltirilgan.
 
-## Ijtimoiy tarmoqlar
-Saytning pastki qismida quyidagi havolalar ikonkalari bilan joylashtirilgan:
-- Telegram: https://t.me/Azmff17
-- Instagram: https://www.instagram.com/Azmff17/
-
-Havolalarni o‘zgartirish uchun `index.html` faylining oxiridagi `footer-socials` bo‘limidagi URL manzillarni almashtiring.
+## Eslatma
+Google yoki boshqa AI tizimlarida ko‘rinish kafolatlanmaydi. Sitemap qidiruv tizimlariga sahifani topishda yordam beradi, ammo indekslashni kafolatlamaydi.
