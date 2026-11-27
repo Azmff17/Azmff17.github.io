@@ -16,3 +16,11 @@
 - Maktab raqamlari va o‘qish yillari foydalanuvchi bergan ma’lumotlar asosida kiritildi. Joylashdan oldin ularni tekshirib chiqing.
 - `canonical` manzilini haqiqiy GitHub Pages manzilingizga almashtiring.
 - Google indekslashi kafolatlanmaydi va vaqt olishi mumkin.
+
+
+## Ijtimoiy tarmoqlar
+Saytning pastki qismida quyidagi havolalar ikonkalari bilan joylashtirilgan:
+- Telegram: https://t.me/Azmff17
+- Instagram: https://www.instagram.com/Azmff17/
+
+Havolalarni o‘zgartirish uchun `index.html` faylining oxiridagi `footer-socials` bo‘limidagi URL manzillarni almashtiring.
